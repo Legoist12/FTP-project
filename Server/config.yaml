@@ -1,0 +1,13 @@
+socket:
+  ip: "0.0.0.0"
+  port: 12345
+  chunk-size: 4096
+  worker-threads: 8
+  auth-threads: 2
+aes:
+  key-length: 32
+  iv-length: 16
+  block-size: 16
+rsa:
+  key-size: 2048
+  public-exponent: 65537
